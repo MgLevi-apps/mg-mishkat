@@ -14,6 +14,7 @@
 ![Languages](https://img.shields.io/badge/AR%20%C2%B7%20EN%20%C2%B7%20FR-3%20languages-D9A441?style=for-the-badge)
 ![Offline](https://img.shields.io/badge/100%25-offline-064E3B?style=for-the-badge)
 ![Free](https://img.shields.io/badge/free-no%20ads-blue?style=for-the-badge)
+![Downloads](https://img.shields.io/github/downloads/maysaraalbagdady-design/mg-mishkat/total?style=for-the-badge&color=0B7A5C&label=downloads)
 
 ## ⬇️ تحميل التطبيق · Download · Télécharger
 
