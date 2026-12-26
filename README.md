@@ -9,7 +9,7 @@
 **MG Mishkat** — Prayer times, adhkar, Quran and more, in Arabic, English & Français. Fully offline.
 **MG Mishkat** — Horaires de prière, adhkar, Coran et plus, en arabe, anglais et français. 100 % hors ligne.
 
-![Version](https://img.shields.io/badge/version-v1.2-0B7A5C?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-v1.3.8-0B7A5C?style=for-the-badge)
 ![Android](https://img.shields.io/badge/Android-APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Languages](https://img.shields.io/badge/AR%20%C2%B7%20EN%20%C2%B7%20FR-3%20languages-D9A441?style=for-the-badge)
 ![Offline](https://img.shields.io/badge/100%25-offline-064E3B?style=for-the-badge)
@@ -18,7 +18,7 @@
 
 ## ⬇️ تحميل التطبيق · Download · Télécharger
 
-### [📱 تنزيل MGMishkat.apk (الإصدار v1.2)](https://github.com/maysaraalbagdady-design/mg-mishkat/releases/download/v1.2/MGMishkat.apk)
+### [📱 تنزيل MGMishkat.apk (الإصدار v1.3.8)](https://github.com/maysaraalbagdady-design/mg-mishkat/releases/download/v1.3.8/MGMishkat.apk)
 
 [كل الإصدارات · All releases · Toutes les versions](https://github.com/maysaraalbagdady-design/mg-mishkat/releases)
 
@@ -142,7 +142,7 @@
 - **Daily religious fact & quiz** with points and levels; share verses/adhkar as image cards.
 - Interface in **Arabic, English and Français** (Quran and adhkar texts remain in Arabic). Dark mode, large font, backup export/import.
 
-**Install:** download [MGMishkat.apk](https://github.com/maysaraalbagdady-design/mg-mishkat/releases/download/v1.2/MGMishkat.apk), allow installation from this source, allow notifications (and exact alarms if asked), then pick your city. Android 8.0+. iPhone version is not available for now (Apple does not allow direct installs outside its store).
+**Install:** download [MGMishkat.apk](https://github.com/maysaraalbagdady-design/mg-mishkat/releases/download/v1.3.8/MGMishkat.apk), allow installation from this source, allow notifications (and exact alarms if asked), then pick your city. Android 8.0+. iPhone version is not available for now (Apple does not allow direct installs outside its store).
 
 ## 🇫🇷 Français
 
@@ -156,7 +156,7 @@
 - **Information religieuse et question du jour** avec points et niveaux ; partage de versets/adhkar en cartes images.
 - Interface en **arabe, anglais et français** (les textes du Coran et des adhkar restent en arabe). Mode sombre, grande police, sauvegarde export/import.
 
-**Installation :** téléchargez [MGMishkat.apk](https://github.com/maysaraalbagdady-design/mg-mishkat/releases/download/v1.2/MGMishkat.apk), autorisez l'installation depuis cette source, autorisez les notifications (et les alarmes exactes si demandé), puis choisissez votre ville. Android 8.0+. Pas de version iPhone pour le moment (Apple n'autorise pas l'installation directe hors de sa boutique).
+**Installation :** téléchargez [MGMishkat.apk](https://github.com/maysaraalbagdady-design/mg-mishkat/releases/download/v1.3.8/MGMishkat.apk), autorisez l'installation depuis cette source, autorisez les notifications (et les alarmes exactes si demandé), puis choisissez votre ville. Android 8.0+. Pas de version iPhone pour le moment (Apple n'autorise pas l'installation directe hors de sa boutique).
 
 ---
 
