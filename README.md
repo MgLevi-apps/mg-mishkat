@@ -9,7 +9,7 @@
 **MG Mishkat** — Prayer times with famous muezzin voices, adhkar, Quran, stats and more, in Arabic, English & Français.
 **MG Mishkat** — Horaires de prière avec des voix de muezzins célèbres, adhkar, Coran, statistiques et plus, en arabe, anglais et français.
 
-![Version](https://img.shields.io/badge/version-v1.3.10-0B7A5C?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-v1.3.11-0B7A5C?style=for-the-badge)
 ![Android](https://img.shields.io/badge/Android-APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Languages](https://img.shields.io/badge/AR%20%C2%B7%20EN%20%C2%B7%20FR-3%20languages-D9A441?style=for-the-badge)
 ![Free](https://img.shields.io/badge/free-no%20ads-blue?style=for-the-badge)
@@ -17,7 +17,7 @@
 
 ## ⬇️ تحميل التطبيق · Download · Télécharger
 
-### [📱 تنزيل MGMishkat.apk (الإصدار v1.3.10)](https://github.com/maysaraalbagdady-design/mg-mishkat/releases/download/v1.3.10/MGMishkat.apk)
+### [📱 تنزيل MGMishkat.apk (الإصدار v1.3.11)](https://github.com/maysaraalbagdady-design/mg-mishkat/releases/download/v1.3.11/MGMishkat.apk)
 
 [كل الإصدارات · All releases · Toutes les versions](https://github.com/maysaraalbagdady-design/mg-mishkat/releases)
 
@@ -156,7 +156,7 @@
 - **4 color themes**, home-screen widgets (prayer times and a tasbih you can count from the home screen), onboarding tour, update notifications, backup export/import.
 - Interface in **Arabic, English and Français** (Quran and adhkar texts remain in Arabic), Western digits everywhere, large-font option.
 
-**Install:** download [MGMishkat.apk](https://github.com/maysaraalbagdady-design/mg-mishkat/releases/download/v1.3.10/MGMishkat.apk), allow installation from this source, allow notifications (and exact alarms if asked), then pick your city and muezzin voice. Android 8.0+. iPhone version is not available for now (Apple does not allow direct installs outside its store).
+**Install:** download [MGMishkat.apk](https://github.com/maysaraalbagdady-design/mg-mishkat/releases/download/v1.3.11/MGMishkat.apk), allow installation from this source, allow notifications (and exact alarms if asked), then pick your city and muezzin voice. Android 8.0+. iPhone version is not available for now (Apple does not allow direct installs outside its store).
 
 ## 🇫🇷 Français
 
@@ -173,7 +173,7 @@
 - **4 thèmes de couleurs**, widgets d'écran d'accueil (horaires de prière et tasbih utilisable depuis l'écran d'accueil), visite guidée, notifications de mise à jour, sauvegarde export/import.
 - Interface en **arabe, anglais et français** (les textes du Coran et des adhkar restent en arabe), chiffres occidentaux partout, option grande police.
 
-**Installation :** téléchargez [MGMishkat.apk](https://github.com/maysaraalbagdady-design/mg-mishkat/releases/download/v1.3.10/MGMishkat.apk), autorisez l'installation depuis cette source, autorisez les notifications (et les alarmes exactes si demandé), puis choisissez votre ville et la voix du muezzin. Android 8.0+. Pas de version iPhone pour le moment (Apple n'autorise pas l'installation directe hors de sa boutique).
+**Installation :** téléchargez [MGMishkat.apk](https://github.com/maysaraalbagdady-design/mg-mishkat/releases/download/v1.3.11/MGMishkat.apk), autorisez l'installation depuis cette source, autorisez les notifications (et les alarmes exactes si demandé), puis choisissez votre ville et la voix du muezzin. Android 8.0+. Pas de version iPhone pour le moment (Apple n'autorise pas l'installation directe hors de sa boutique).
 
 ---
 
