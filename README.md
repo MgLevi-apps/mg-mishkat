@@ -8,7 +8,7 @@
 
 **Mishkat** — Prayer times with famous muezzin voices, adhkar, Quran, stats and more, in Arabic, English & Français.
 
-![Version](https://img.shields.io/badge/version-v1.5.1-0B7A5C?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-v1.5.2-0B7A5C?style=for-the-badge)
 ![Android](https://img.shields.io/badge/Android-APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Languages](https://img.shields.io/badge/AR%20%C2%B7%20EN%20%C2%B7%20FR-3%20languages-D9A441?style=for-the-badge)
 ![Free](https://img.shields.io/badge/free-no%20ads-blue?style=for-the-badge)
@@ -16,7 +16,7 @@
 
 ## ⬇️ تحميل التطبيق · Download · Télécharger
 
-### [📱 تنزيل MGMishkat.apk (الإصدار v1.5.1)](https://github.com/MgLevi-apps/mg-mishkat/releases/download/v1.5.1/MGMishkat.apk)
+### [📱 تنزيل MGMishkat.apk (الإصدار v1.5.2)](https://github.com/MgLevi-apps/mg-mishkat/releases/download/v1.5.2/MGMishkat.apk)
 
 [كل الإصدارات · All releases · Toutes les versions](https://github.com/MgLevi-apps/mg-mishkat/releases)
 
@@ -94,7 +94,7 @@
 - Tracking & stats, Friday & Ramadan modes, home-screen widgets, backup export/import.
 - Interface in **Arabic, English and Français**.
 
-**Install:** download [MGMishkat.apk](https://github.com/MgLevi-apps/mg-mishkat/releases/download/v1.5.1/MGMishkat.apk), allow installation from this source, allow notifications, then pick your city and muezzin voice. Android 8.0+.
+**Install:** download [MGMishkat.apk](https://github.com/MgLevi-apps/mg-mishkat/releases/download/v1.5.2/MGMishkat.apk), allow installation from this source, allow notifications, then pick your city and muezzin voice. Android 8.0+.
 
 **Developer: MG**
 
@@ -102,6 +102,6 @@
 
 <div align="center">
 
-**مِشْكَاة v1.5.1** · تطوير: MG
+**مِشْكَاة v1.5.2** · تطوير: MG
 
 </div>
